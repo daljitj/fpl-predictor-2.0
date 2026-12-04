@@ -1,0 +1,269 @@
+{
+  "season": "2026-27",
+  "gameweek": 14,
+  "made_at": "2026-12-04T16:42:45.933069+00:00",
+  "deadline": "2026-12-05T11:00:00Z",
+  "mode": "transfers",
+  "squad": [
+    1,
+    566,
+    115,
+    124,
+    40,
+    154,
+    250,
+    286,
+    316,
+    334,
+    362,
+    372,
+    379,
+    411,
+    449
+  ],
+  "lineups": [
+    {
+      "gameweek": 14,
+      "start": [
+        1,
+        115,
+        124,
+        154,
+        334,
+        362,
+        372,
+        379,
+        411,
+        449,
+        566
+      ],
+      "captain": 411,
+      "predicted": 57.25
+    },
+    {
+      "gameweek": 15,
+      "start": [
+        1,
+        40,
+        115,
+        124,
+        154,
+        334,
+        362,
+        372,
+        379,
+        411,
+        449
+      ],
+      "captain": 411,
+      "predicted": 56.41
+    },
+    {
+      "gameweek": 16,
+      "start": [
+        1,
+        40,
+        115,
+        124,
+        154,
+        334,
+        362,
+        372,
+        379,
+        411,
+        566
+      ],
+      "captain": 411,
+      "predicted": 62.95
+    }
+  ],
+  "inputs": {
+    "understat": true,
+    "understat_stale": true,
+    "odds": true
+  },
+  "bank": 13,
+  "free_transfers": 2,
+  "sell_prices": {
+    "250": 45,
+    "566": 51,
+    "112": 51,
+    "115": 52,
+    "334": 52,
+    "40": 78,
+    "124": 60,
+    "154": 96,
+    "372": 54,
+    "411": 156,
+    "379": 94,
+    "1": 61,
+    "31": 46,
+    "316": 54,
+    "286": 52
+  },
+  "transfers_out": [
+    112,
+    31
+  ],
+  "transfers_in": [
+    362,
+    449
+  ],
+  "hits": 0,
+  "options": [
+    {
+      "transfers": 0,
+      "net": 168.97,
+      "gain": 0.0,
+      "hits": 0,
+      "out": [],
+      "in": [],
+      "lineup": {
+        "xi": "Raya | Muharemovi\u0107 (VC), Silva, De Cuyper, Van Hecke | Gro\u00df, Mac Allister, Palmer, Rogers | Haaland (C), Isak",
+        "bench": "Leno, Belloumi, Konsa, Emersonn",
+        "captain": 411,
+        "vice": 334,
+        "start": [
+          1,
+          40,
+          112,
+          115,
+          124,
+          154,
+          334,
+          372,
+          379,
+          411,
+          566
+        ],
+        "bench_order": [
+          250,
+          286,
+          31,
+          316
+        ],
+        "points": 54.0
+      }
+    },
+    {
+      "transfers": 1,
+      "net": 174.25,
+      "gain": 5.27,
+      "hits": 0,
+      "out": [
+        31
+      ],
+      "in": [
+        362
+      ],
+      "lineup": {
+        "xi": "Raya | Muharemovi\u0107 (VC), Silva, De Cuyper, Jacquet | Gro\u00df, Mac Allister, Palmer, Rogers | Haaland (C), Isak",
+        "bench": "Leno, Van Hecke, Belloumi, Emersonn",
+        "captain": 411,
+        "vice": 334,
+        "start": [
+          1,
+          40,
+          115,
+          124,
+          154,
+          334,
+          362,
+          372,
+          379,
+          411,
+          566
+        ],
+        "bench_order": [
+          250,
+          112,
+          286,
+          316
+        ],
+        "points": 55.4
+      }
+    },
+    {
+      "transfers": 2,
+      "net": 176.61,
+      "gain": 7.63,
+      "hits": 0,
+      "out": [
+        112,
+        31
+      ],
+      "in": [
+        362,
+        449
+      ],
+      "lineup": {
+        "xi": "Raya | Hall (VC), Muharemovi\u0107, Silva, De Cuyper, Jacquet | Gro\u00df, Mac Allister, Palmer | Haaland (C), Isak",
+        "bench": "Leno, Rogers, Belloumi, Emersonn",
+        "captain": 411,
+        "vice": 449,
+        "start": [
+          1,
+          115,
+          124,
+          154,
+          334,
+          362,
+          372,
+          379,
+          411,
+          449,
+          566
+        ],
+        "bench_order": [
+          250,
+          40,
+          286,
+          316
+        ],
+        "points": 57.2
+      }
+    },
+    {
+      "transfers": 3,
+      "net": 174.99,
+      "gain": 6.02,
+      "hits": 4,
+      "out": [
+        40,
+        31,
+        316
+      ],
+      "in": [
+        346,
+        366,
+        449
+      ],
+      "lineup": {
+        "xi": "Raya | Hall (VC), Muharemovi\u0107, Silva, De Cuyper | Wirtz, Gro\u00df, Mac Allister | Haaland (C), Isak, Calvert-Lewin",
+        "bench": "Leno, Palmer, Van Hecke, Belloumi",
+        "captain": 411,
+        "vice": 449,
+        "start": [
+          1,
+          115,
+          124,
+          334,
+          346,
+          366,
+          372,
+          379,
+          411,
+          449,
+          566
+        ],
+        "bench_order": [
+          250,
+          154,
+          112,
+          286
+        ],
+        "points": 59.3
+      }
+    }
+  ]
+}
