@@ -1,0 +1,267 @@
+{
+  "season": "2026-27",
+  "gameweek": 18,
+  "made_at": "2026-12-29T00:56:07.927493+00:00",
+  "deadline": "2026-12-29T18:00:00Z",
+  "mode": "transfers",
+  "squad": [
+    566,
+    124,
+    40,
+    154,
+    156,
+    249,
+    250,
+    286,
+    334,
+    362,
+    379,
+    411,
+    112,
+    529,
+    539
+  ],
+  "lineups": [
+    {
+      "gameweek": 18,
+      "start": [
+        40,
+        124,
+        154,
+        156,
+        249,
+        334,
+        362,
+        379,
+        411,
+        529,
+        566
+      ],
+      "captain": 411,
+      "predicted": 56.43
+    },
+    {
+      "gameweek": 19,
+      "start": [
+        40,
+        124,
+        154,
+        156,
+        334,
+        362,
+        379,
+        411,
+        529,
+        539,
+        566
+      ],
+      "captain": 411,
+      "predicted": 60.21
+    },
+    {
+      "gameweek": 20,
+      "start": [
+        40,
+        112,
+        124,
+        154,
+        156,
+        249,
+        334,
+        362,
+        379,
+        411,
+        529
+      ],
+      "captain": 411,
+      "predicted": 54.33
+    }
+  ],
+  "inputs": {
+    "understat": true,
+    "understat_stale": true,
+    "odds": true
+  },
+  "bank": 2,
+  "free_transfers": 1,
+  "sell_prices": {
+    "529": 48,
+    "362": 52,
+    "112": 50,
+    "334": 53,
+    "40": 78,
+    "124": 60,
+    "154": 95,
+    "366": 81,
+    "411": 157,
+    "379": 91,
+    "249": 57,
+    "250": 45,
+    "566": 51,
+    "539": 39,
+    "286": 50
+  },
+  "transfers_out": [
+    366
+  ],
+  "transfers_in": [
+    156
+  ],
+  "hits": 0,
+  "options": [
+    {
+      "transfers": 0,
+      "net": 167.4,
+      "gain": 0.0,
+      "hits": 0,
+      "out": [],
+      "in": [],
+      "lineup": {
+        "xi": "Roefs | Muharemovi\u0107 (VC), Silva, Jacquet | Palmer, Rogers, Gro\u00df, Wirtz | Haaland (C), Isak, Barry",
+        "bench": "Leno, Belloumi, Van Hecke, O'Nien",
+        "captain": 411,
+        "vice": 334,
+        "start": [
+          40,
+          124,
+          154,
+          249,
+          334,
+          362,
+          366,
+          379,
+          411,
+          529,
+          566
+        ],
+        "bench_order": [
+          250,
+          286,
+          112,
+          539
+        ],
+        "points": 55.0
+      }
+    },
+    {
+      "transfers": 1,
+      "net": 170.97,
+      "gain": 3.57,
+      "hits": 0,
+      "out": [
+        366
+      ],
+      "in": [
+        156
+      ],
+      "lineup": {
+        "xi": "Roefs | Muharemovi\u0107 (VC), Silva, Jacquet | Neto, Palmer, Rogers, Gro\u00df | Haaland (C), Isak, Barry",
+        "bench": "Leno, Belloumi, Van Hecke, O'Nien",
+        "captain": 411,
+        "vice": 334,
+        "start": [
+          40,
+          124,
+          154,
+          156,
+          249,
+          334,
+          362,
+          379,
+          411,
+          529,
+          566
+        ],
+        "bench_order": [
+          250,
+          286,
+          112,
+          539
+        ],
+        "points": 56.4
+      }
+    },
+    {
+      "transfers": 2,
+      "net": 169.49,
+      "gain": 2.09,
+      "hits": 4,
+      "out": [
+        366,
+        286
+      ],
+      "in": [
+        156,
+        453
+      ],
+      "lineup": {
+        "xi": "Roefs | Muharemovi\u0107 (VC), Silva, Jacquet | Neto, Palmer, Barnes, Rogers | Haaland (C), Isak, Barry",
+        "bench": "Leno, Gro\u00df, Van Hecke, O'Nien",
+        "captain": 411,
+        "vice": 334,
+        "start": [
+          40,
+          154,
+          156,
+          249,
+          334,
+          362,
+          379,
+          411,
+          453,
+          529,
+          566
+        ],
+        "bench_order": [
+          250,
+          124,
+          112,
+          539
+        ],
+        "points": 57.6
+      }
+    },
+    {
+      "transfers": 3,
+      "net": 167.5,
+      "gain": 0.09,
+      "hits": 8,
+      "out": [
+        154,
+        366,
+        566
+      ],
+      "in": [
+        156,
+        598,
+        426
+      ],
+      "lineup": {
+        "xi": "Roefs | Muharemovi\u0107, Elvedi, Jacquet | B.Fernandes (VC), Neto, Rogers, Gro\u00df | Haaland (C), Isak, Barry",
+        "bench": "Leno, Belloumi, Van Hecke, O'Nien",
+        "captain": 411,
+        "vice": 426,
+        "start": [
+          40,
+          124,
+          156,
+          249,
+          334,
+          362,
+          379,
+          411,
+          426,
+          529,
+          598
+        ],
+        "bench_order": [
+          250,
+          286,
+          112,
+          539
+        ],
+        "points": 58.6
+      }
+    }
+  ]
+}
